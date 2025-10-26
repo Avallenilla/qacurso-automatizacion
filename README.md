@@ -24,3 +24,6 @@ COMANDO PARA EJECUCION DE PRUEBAS
 pytest -v --html=reporte.html
 
 Captura de evidencias
+tener intalado python
+pytest
+selenium
